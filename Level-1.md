@@ -10,7 +10,7 @@ _Orte bekommen noch Namen._
 
 `secret`
 
-Ort 1 und 2 sind <x> km von einander entfernt, Ort 2 und 3 sind <x> km voneinander entfernt, Ort 3 und 1 sind <x> km voneinander entfernt.
+Ort 1 und 2 sind x km von einander entfernt, Ort 2 und 3 sind x km voneinander entfernt, Ort 3 und 1 sind x km voneinander entfernt.
 
 ### Hinweis
 
@@ -23,6 +23,7 @@ Berechne den Mittelpunkt des Dreiecks.
 `solution`
 
 **Falsch**: " "
+
 **Richtig**: " "
 
 ## Technische Dokumentation
@@ -30,6 +31,7 @@ Berechne den Mittelpunkt des Dreiecks.
 1. Entfernungen sind random mit der Auflage, dass sie ein Dreieck ergeben müssen. 
 
 Seiten eines Dreiecks U = a + b + c
+
 Innenwinkelsatz: 𝛼 + 𝛽 + 𝛾 = 180°
 
 _Wir können auch rechtwinkliges Dreieck sagen als Anforderung. Ist ja jetzt nur ein Beispiel hier 😅_
