@@ -1,25 +1,31 @@
 Author: 
 
-# Story
+## Story
 
 1818, London ist in Angst und Schrecken: Augenzeugenberichte eines Monsters, das sich in den dunklen Kopfsteinpflasterstraßen versteckt hält, häufen sich. Den Berichten zufolge, ist es ein Mann, gross wie ein Ochse und schrecklich entstellt durch Narben. Du willst der Sache auf den Grund gehen und breitest deine große Karte auf dem Esstisch aus. Wo wurde er überall gesichtet? Ort 1, Ort 2, Ort 3 - Bei genauerer Betrachtung fällt dir auf, dass die Orte ein Dreieck ergeben. 
 
 _Orte bekommen noch Namen._
 
-## Rätsel `secret`
+### Rätsel
+
+`secret`
 
 Ort 1 und 2 sind <x> km von einander entfernt, Ort 2 und 3 sind <x> km voneinander entfernt, Ort 3 und 1 sind <x> km voneinander entfernt.
 
-## Hinweis `hint`
+### Hinweis
+
+`hint`
 
 Berechne den Mittelpunkt des Dreiecks.
 
-## Lösung `solution`
+### Lösung
+
+`solution`
 
 **Falsch**: " "
 **Richtig**: " "
 
-# Technische Dokumentation
+## Technische Dokumentation
 
 1. Entfernungen sind random mit der Auflage, dass sie ein Dreieck ergeben müssen. 
 
