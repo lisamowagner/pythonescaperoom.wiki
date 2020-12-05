@@ -1,8 +1,8 @@
 Welcome to the pythonescaperoom wiki!
 
-# Story
 
-Frankenstein 1818
+
+# DRAFT
 
 ## Level 1
 
